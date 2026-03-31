@@ -1,0 +1,22 @@
+{
+  "item_id": "prayer_wheel",
+  "name": "Prayer Wheel",
+  "item_type": "adventuring_gear",
+  "description": "",
+  "weight": 2.0,
+  "value_gp": 5.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

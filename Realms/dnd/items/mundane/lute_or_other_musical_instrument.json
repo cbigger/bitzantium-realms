@@ -1,0 +1,27 @@
+{
+  "item_id": "lute_or_other_musical_instrument",
+  "name": "Musical Instrument",
+  "item_type": "instrument",
+  "description": "",
+  "weight": 2.0,
+  "value_gp": 30.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": {
+    "instrument_type": "lute_or_other_musical_instrument",
+    "associated_skills": [
+      "performance"
+    ]
+  },
+  "container_properties": null,
+  "magic_properties": null
+}

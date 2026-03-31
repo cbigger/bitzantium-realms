@@ -1,0 +1,43 @@
+{
+  "item_id": "glaive",
+  "name": "Glaive",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 6.0,
+  "value_gp": 20.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [
+    "heavy",
+    "reach",
+    "two-handed"
+  ],
+  "weapon_properties": {
+    "category": "martial",
+    "weapon_type": "melee",
+    "damage_dice": "1d10",
+    "damage_type": "slashing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": null,
+    "range_max": null,
+    "properties": [
+      "heavy",
+      "reach",
+      "two-handed"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

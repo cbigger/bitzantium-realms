@@ -1,0 +1,27 @@
+{
+  "item_id": "disguise_kit",
+  "name": "Disguise Kit",
+  "item_type": "tool",
+  "description": "",
+  "weight": 3.0,
+  "value_gp": 25.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": {
+    "tool_category": "disguise_kit",
+    "associated_skills": [
+      "deception"
+    ]
+  },
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

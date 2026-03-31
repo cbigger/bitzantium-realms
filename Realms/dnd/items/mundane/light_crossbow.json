@@ -1,0 +1,39 @@
+{
+  "item_id": "light_crossbow",
+  "name": "Light Crossbow",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 5.0,
+  "value_gp": 25.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": {
+    "category": "simple",
+    "weapon_type": "ranged",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": 80,
+    "range_max": 320,
+    "properties": [
+      "ammunition",
+      "loading",
+      "two-handed"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

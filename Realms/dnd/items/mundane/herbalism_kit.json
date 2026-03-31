@@ -1,0 +1,28 @@
+{
+  "item_id": "herbalism_kit",
+  "name": "Herbalism Kit",
+  "item_type": "tool",
+  "description": "",
+  "weight": 3.0,
+  "value_gp": 5.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": {
+    "tool_category": "herbalism_kit",
+    "associated_skills": [
+      "medicine",
+      "nature"
+    ]
+  },
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

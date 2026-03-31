@@ -1,0 +1,31 @@
+{
+  "item_id": "scale_mail",
+  "name": "Scale mail",
+  "item_type": "armor",
+  "description": "",
+  "weight": 0.0,
+  "value_gp": 50.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": {
+    "armor_type": "medium",
+    "base_ac": 14,
+    "ac_bonus": 0,
+    "max_dex_bonus": 2,
+    "strength_requirement": 0,
+    "stealth_disadvantage": true,
+    "don_time_minutes": 5,
+    "doff_time_minutes": 5
+  },
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

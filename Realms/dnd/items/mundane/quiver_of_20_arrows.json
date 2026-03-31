@@ -1,0 +1,31 @@
+{
+  "item_id": "quiver_of_20_arrows",
+  "name": "Quiver of 20 Arrows",
+  "item_type": "ammunition",
+  "description": "",
+  "weight": 1.0,
+  "value_gp": 1.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": {
+    "compatible_weapon_types": [
+      "shortbow",
+      "longbow"
+    ],
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "silvered": false,
+    "quantity_per_purchase": 20
+  },
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

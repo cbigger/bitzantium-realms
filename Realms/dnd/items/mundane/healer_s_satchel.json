@@ -1,0 +1,27 @@
+{
+  "item_id": "healer_s_satchel",
+  "name": "Healer's Satchel",
+  "item_type": "tool",
+  "description": "",
+  "weight": 3.0,
+  "value_gp": 5.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": {
+    "tool_category": "other",
+    "associated_skills": [
+      "medicine"
+    ]
+  },
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

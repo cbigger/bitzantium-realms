@@ -1,0 +1,27 @@
+{
+  "item_id": "thieves_tools",
+  "name": "Thieves' Tools",
+  "item_type": "tool",
+  "description": "",
+  "weight": 1.0,
+  "value_gp": 25.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": {
+    "tool_category": "thieves_tools",
+    "associated_skills": [
+      "sleight_of_hand"
+    ]
+  },
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

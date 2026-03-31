@@ -1,0 +1,39 @@
+{
+  "item_id": "javelin",
+  "name": "Javelin",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 2.0,
+  "value_gp": 0.5,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [
+    "thrown"
+  ],
+  "weapon_properties": {
+    "category": "simple",
+    "weapon_type": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "piercing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": 30,
+    "range_max": 120,
+    "properties": [
+      "thrown"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

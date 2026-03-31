@@ -1,0 +1,31 @@
+{
+  "item_id": "leather",
+  "name": "Leather",
+  "item_type": "armor",
+  "description": "",
+  "weight": 0.0,
+  "value_gp": 10.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": {
+    "armor_type": "light",
+    "base_ac": 11,
+    "ac_bonus": 0,
+    "max_dex_bonus": null,
+    "strength_requirement": 0,
+    "stealth_disadvantage": false,
+    "don_time_minutes": 1,
+    "doff_time_minutes": 1
+  },
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

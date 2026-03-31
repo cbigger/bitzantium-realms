@@ -1,0 +1,31 @@
+{
+  "item_id": "or_c_chain_mail_if_proficient",
+  "name": "Chain Mail",
+  "item_type": "armor",
+  "description": "",
+  "weight": 55.0,
+  "value_gp": 75.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": {
+    "armor_type": "heavy",
+    "base_ac": 16,
+    "ac_bonus": 0,
+    "max_dex_bonus": 0,
+    "strength_requirement": 13,
+    "stealth_disadvantage": true,
+    "don_time_minutes": 10,
+    "doff_time_minutes": 5
+  },
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

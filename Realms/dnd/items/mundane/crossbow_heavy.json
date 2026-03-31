@@ -1,0 +1,45 @@
+{
+  "item_id": "crossbow_heavy",
+  "name": "Crossbow, heavy",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 18.0,
+  "value_gp": 50.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [
+    "ammunition",
+    "heavy",
+    "loading",
+    "two-handed"
+  ],
+  "weapon_properties": {
+    "category": "martial",
+    "weapon_type": "ranged",
+    "damage_dice": "1d10",
+    "damage_type": "piercing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": 100,
+    "range_max": 400,
+    "properties": [
+      "ammunition",
+      "heavy",
+      "loading",
+      "two-handed"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

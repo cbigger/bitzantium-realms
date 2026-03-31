@@ -1,0 +1,38 @@
+{
+  "item_id": "two_handaxes",
+  "name": "Handaxe",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 2.0,
+  "value_gp": 5.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": {
+    "category": "simple",
+    "weapon_type": "melee",
+    "damage_dice": "1d6",
+    "damage_type": "slashing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": 20,
+    "range_max": 60,
+    "properties": [
+      "light",
+      "thrown"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

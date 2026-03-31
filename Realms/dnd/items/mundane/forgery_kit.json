@@ -1,0 +1,27 @@
+{
+  "item_id": "forgery_kit",
+  "name": "Forgery Kit",
+  "item_type": "tool",
+  "description": "",
+  "weight": 5.0,
+  "value_gp": 15.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [],
+  "weapon_properties": null,
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": {
+    "tool_category": "forgery_kit",
+    "associated_skills": [
+      "deception"
+    ]
+  },
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}

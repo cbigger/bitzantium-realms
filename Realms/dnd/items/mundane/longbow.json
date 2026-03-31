@@ -1,0 +1,43 @@
+{
+  "item_id": "longbow",
+  "name": "Longbow",
+  "item_type": "weapon",
+  "description": "",
+  "weight": 2.0,
+  "value_gp": 50.0,
+  "rarity": "mundane",
+  "magical": false,
+  "requires_attunement": false,
+  "attunement_requirements": null,
+  "tags": [
+    "ammunition",
+    "heavy",
+    "two-handed"
+  ],
+  "weapon_properties": {
+    "category": "martial",
+    "weapon_type": "ranged",
+    "damage_dice": "1d8",
+    "damage_type": "piercing",
+    "versatile_damage": null,
+    "attack_bonus": 0,
+    "damage_bonus": 0,
+    "range_normal": 150,
+    "range_max": 600,
+    "properties": [
+      "ammunition",
+      "heavy",
+      "two-handed"
+    ],
+    "silvered": false,
+    "adamantine": false
+  },
+  "armor_properties": null,
+  "ammunition_properties": null,
+  "consumable_properties": null,
+  "scroll_properties": null,
+  "tool_properties": null,
+  "instrument_properties": null,
+  "container_properties": null,
+  "magic_properties": null
+}
